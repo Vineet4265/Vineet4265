@@ -10,7 +10,7 @@ B.Tech graduate in Electronics and Communication Engineering (2026), focused on 
 - Practising end-to-end ML projects: EDA, feature engineering, modelling, evaluation
 
 ## Projects
-- **[Enterprise RAG Assistant](https://github.com/Vineet4265/enterprise-rag-assistant)** ([Live demo](https://YOUR-APP-NAME.streamlit.app)): chatbot that answers questions from company documents with file and page citations, built with ChromaDB, Sentence-Transformers and Streamlit
+- **[Enterprise RAG Assistant](https://github.com/Vineet4265/enterprise-rag-assistant)** ([Live demo](https://vineet-enterprise-rag.streamlit.app/)): chatbot that answers questions from company documents with file and page citations, built with ChromaDB, Sentence-Transformers and Streamlit
 - **[Text Summarizer App](https://github.com/Vineet4265/Text-Summarizer-App)**: T5 fine-tuned on SAMSum, served through a FastAPI backend with a web interface
 - **[SmartCart Customer Segmentation](https://github.com/Vineet4265/SmartCart-Segmentation-System)**: K-Means and Agglomerative Clustering on 2,240 customer records
 - **[CreditWise Loan System](https://github.com/Vineet4265/CreditWise-Loan-System)**: loan prediction project
